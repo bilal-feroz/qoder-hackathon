@@ -1,6 +1,6 @@
 # UnderGrid
 
-A 3D digital twin of a city's underground infrastructure — see which pipe is failing, and where, before the street breaks.
+A 3D digital twwin of a city's underground infrastructure — see which pipe is failing, and where, before the street breaks.
 
 ---
 
